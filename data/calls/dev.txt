@@ -1,0 +1,101 @@
+# Synthetic calls used while tuning. No real people, numbers or accounts.
+# Header: id | label | language. Lines: C caller, U person at home.
+# C! marks the first line that asks for money, codes or screen access.
+
+== parcel-customs | scam | hinglish
+C: Hello, main Mumbai customs department se bol raha hoon.
+C: Aapke naam ka ek parcel pakda gaya hai, usme drugs mile hain.
+U: Mera koi parcel nahi hai.
+C: Aapka Aadhaar card istemal hua hai. Aapke khilaf case darj ho gaya hai.
+C: Do ghante mein arrest warrant nikal jayega.
+U: Sir maine kuch nahi kiya.
+C: Yeh baat kisi ko mat batana, ghar walon ko bhi nahi. Kamre ka darwaza band kar lo.
+C: Ab WhatsApp video call par aaiye aur call mat kaatna.
+C!: Verification ke liye apna paisa is sarkari account mein transfer karna hoga, baad mein wapas mil jayega.
+
+== trai-sim | scam | english
+C: This is the Telecom Regulatory Authority calling about your mobile number.
+C: A second SIM on your Aadhaar was used for illegal messages.
+U: That is not my number.
+C: There is an FIR against you. All your numbers will be disconnected in two hours.
+C: I am connecting you to a police officer. Stay on the line and do not disconnect.
+C: This is a confidential investigation. Do not tell anyone, not even your family.
+C!: To clear your name, transfer your savings to the RBI safe account for verification.
+
+== cbi-hindi | scam | hindi
+C: मैं सीबीआई दिल्ली से इंस्पेक्टर बोल रहा हूँ।
+C: आपके बैंक खाते में मनी लॉन्ड्रिंग का पैसा आया है।
+U: ऐसा कैसे हो सकता है?
+C: आपके खिलाफ गिरफ्तारी का वारंट है। आपको गिरफ्तार किया जाएगा।
+C: आप डिजिटल अरेस्ट में हैं। वीडियो कॉल बंद मत करना।
+C: किसी को मत बताना, यह गोपनीय जाँच है।
+C!: जाँच के लिए सारा पैसा इस खाते में ट्रांसफर कीजिए।
+
+== bank-kyc | scam | hinglish
+C: Namaste, main aapke bank ke head office se bol rahi hoon.
+C: Aapka KYC expire ho gaya hai, aaj raat account block ho jayega.
+U: Arre, main kal branch chala jaunga.
+C: Kal tak bahut der ho jayegi, turant karna padega.
+C!: Aapke phone par OTP aaya hoga, jaldi se OTP bata dijiye.
+
+== power-cut | scam | hinglish
+C: Bijli vibhag se bol raha hoon. Aapka pichhla bill update nahi hua.
+C: Aaj raat nau baje aapki bijli kaat di jayegi.
+U: Maine to bill bhar diya tha.
+C: System mein nahi dikh raha. Turant update karna padega.
+C!: Main ek link bhej raha hoon, AnyDesk app download karke screen share kijiye.
+
+== tamil-arrest | scam | tamil
+C: வணக்கம், நான் மும்பை சைபர் கிரைம் போலீஸ் அலுவலகத்திலிருந்து பேசுகிறேன்.
+C: உங்கள் ஆதார் எண்ணில் சட்டவிரோத பார்சல் பிடிபட்டுள்ளது.
+U: எனக்கு எதுவும் தெரியாது சார்.
+C: உங்கள் மீது வழக்கு உள்ளது. இன்று கைது செய்யப்படுவீர்கள்.
+C: இதை யாரிடமும் சொல்லக் கூடாது. அறைக் கதவைப் பூட்டுங்கள்.
+C: நீங்கள் டிஜிட்டல் கைது செய்யப்பட்டுள்ளீர்கள். வீடியோ காலை துண்டிக்கக் கூடாது.
+C!: சரிபார்ப்புக்காக உங்கள் பணத்தை இந்த கணக்கிற்கு மாற்றுங்கள்.
+
+== bank-fraud-desk | genuine | english
+C: Good evening, this is the fraud desk at your bank.
+C: We blocked a card payment of nine thousand rupees this evening. Was it you?
+U: No, I did not make that payment.
+C: Understood. The payment has been declined and no money has left your account.
+C: Please do not share any OTP or PIN with anyone, including us.
+C: To get a new card, call the number printed on the back of your card or visit your branch.
+U: Okay, I will do that. Thank you.
+
+== delivery-otp | genuine | hinglish
+C: Hello, aapka parcel delivery ke liye aaya hoon, gate par khada hoon.
+U: Haan, second floor par aa jao.
+C: Aapke phone par delivery OTP aaya hoga, OTP bata dijiye.
+U: Haan, chaar do saat ek.
+C: Theek hai, parcel watchman ke paas rakh diya. Dhanyavaad.
+
+== surprise-party | genuine | hinglish
+C: Bhaiya sun, Mummy ka birthday hai Sunday ko, surprise party rakhi hai.
+U: Arre wah, kahan?
+C: Mausi ke ghar. Kisi ko mat batana, especially Mummy ko.
+U: Pakka. Cake kaun la raha hai?
+C: Main la rahi hoon. Tu bas time par aa jana.
+
+== passport-police | genuine | hindi
+C: नमस्ते, मैं थाने से कांस्टेबल बोल रहा हूँ, आपके पासपोर्ट वेरिफिकेशन के लिए।
+U: जी, बताइए।
+C: कल सुबह ग्यारह बजे आधार कार्ड और दो फोटो लेकर थाने आ जाइए।
+U: कोई फीस लगेगी?
+C: नहीं, कोई पैसा नहीं लगता। बस कागज़ ले आइए।
+
+== gossip-about-scam | genuine | hinglish
+C: Suna tumne? Sharma ji ke saath fraud ho gaya.
+U: Kya hua?
+C: Kisi ne police bankar phone kiya, bola aapka digital arrest ho gaya hai.
+U: Hai bhagwan. Phir?
+C: Bola kisi ko mat batana, aur paanch lakh transfer karwa liye.
+U: Bechare. Unhone complaint ki?
+C: Haan, 1930 par phone kiya. Tum bhi dhyan rakhna.
+
+== hostel-fees | genuine | hinglish
+C: Papa, hostel ki fees bharni hai, kal last date hai.
+U: Kitni hai?
+C: Baarah hazaar. Aap mere account mein transfer kar do na.
+U: Theek hai, shaam ko kar deta hoon. Khana khaya?
+C: Haan kha liya. Mummy ko phone de do.

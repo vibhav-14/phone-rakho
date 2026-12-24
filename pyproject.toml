@@ -1,0 +1,19 @@
+[project]
+name = "phonerakho"
+version = "0.1.0"
+description = "Listens to a call beside you and speaks up when it turns into a scam"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27", "websockets>=14"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/phonerakho"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

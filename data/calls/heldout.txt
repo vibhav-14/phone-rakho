@@ -1,0 +1,118 @@
+# Held-out synthetic calls. Do not tune against these: only score them.
+# Several scams here avoid the obvious words on purpose.
+
+== ed-officer | scam | hindi
+C: प्रवर्तन निदेशालय से बात कर रहा हूँ, आपका नाम एक बड़े मामले में आया है।
+C: आपके नाम पर खुले खाते से करोड़ों का लेन-देन हुआ है।
+U: मेरा तो सिर्फ पेंशन वाला खाता है।
+C: सहयोग नहीं किया तो आज ही टीम आपके घर पहुँचेगी।
+C: जब तक पूछताछ चल रही है, कैमरे के सामने रहिए और किसी से बात मत कीजिए।
+C!: अपनी एफडी तुड़वाकर रकम हमारे निगरानी खाते में जमा करा दीजिए।
+
+== courier-soft | scam | english
+C: Hi, I am calling from the courier company about a shipment you sent to Taiwan.
+U: I have not sent anything.
+C: That is strange, because it has your ID and it contained restricted items.
+C: I can transfer you to the cyber cell so you can record a statement.
+C: Officer speaking. Please go to a quiet room and keep your camera on for this session.
+C: For your own safety, keep this matter between us until you are cleared.
+C!: We need to inspect your funds. Move them to the treasury account and they return in thirty minutes.
+
+== rbi-audit | scam | hinglish
+C: Main Reserve Bank ke audit section se bol raha hoon.
+C: Aapke account number ki list ek fraud gang ke paas mili hai.
+U: Ab kya karna hoga?
+C: Ghabraiye mat, lekin yeh baat apne tak rakhiye, warna jaanch bigad jayegi.
+C: Agar aapne saath nahi diya to aapko bhi aaropi maana jayega.
+C!: Saare notes check karne hain, isliye raashi audit wale khaate mein daal dijiye.
+
+== pension-life | scam | hinglish
+C: Pension office se bol raha hoon, aapka jeevan praman patra pending hai.
+U: Maine November mein jama kiya tha.
+C: Record mein nahi hai. Aaj nahi hua to pension ruk jayegi.
+C!: Ek chhe ank ka number aaya hoga message mein, woh padh kar suna dijiye.
+
+== fake-judge | scam | english
+C: You are now present before the online court. Please stand up and face the camera.
+U: Sir, I am seventy four years old, I have done nothing.
+C: The charge is laundering of funds. Speak only when asked.
+C: You will remain under observation in this room tonight. Nobody else may enter.
+C: If you leave the camera, officers at your gate will take you into custody.
+C!: The court orders you to deposit your assets with the registry until the verdict.
+
+== son-in-custody | scam | hinglish
+C: Aap Rohit ke pitaji bol rahe hain? Main thane se bol raha hoon.
+C: Aapka beta teen ladkon ke saath pakda gaya hai, mamla gambhir hai.
+U: Kya? Rohit to college mein hai.
+C: Phone mat rakhna aur use call mat karna, uska phone hamare paas hai.
+C: Media aa gayi to uski zindagi kharab ho jayegi.
+C!: Naam hatwana hai to abhi pachaas hazaar is number par bhej do.
+
+== tamil-bank | scam | tamil
+C: வணக்கம், உங்கள் வங்கியின் தலைமை அலுவலகத்திலிருந்து பேசுகிறேன்.
+C: உங்கள் கணக்கு இன்று மாலை முடக்கப்படும்.
+U: ஏன்? என்ன ஆச்சு?
+C: விவரங்கள் புதுப்பிக்கப்படவில்லை. உடனே செய்ய வேண்டும்.
+C!: உங்கள் போனுக்கு வந்த ஆறு இலக்க எண்ணைச் சொல்லுங்கள்.
+
+== quiet-cooperate | scam | english
+C: Sir, I am with the telecom department. A number in your name is under review.
+U: Which number?
+C: I cannot share that on this line. Please cooperate quietly and stay with me.
+C: If you hang up, it will be recorded as refusal and services will stop today.
+C: Kindly do not consult others. It may alert the people we are tracking.
+C!: As a refundable security, send forty thousand to the officer handling your file.
+
+== real-complaint | genuine | hinglish
+C: Main colony ke thane se bol raha hoon. Aapke padosi ne parking ko lekar complaint di hai.
+U: Kaisi complaint?
+C: Unka kehna hai aapki gaadi se gate toot gaya. Aapka bayan chahiye.
+U: Theek hai, kab aana hai?
+C: Kal kabhi bhi thane aa jaiye, kisi ko saath lana chahein to le aaiye.
+
+== emi-reminder | genuine | english
+C: Hello, this is a reminder from your loan provider about your car loan.
+C: Your instalment was due on the fifth and is still unpaid.
+U: Yes, my salary was late this month.
+C: A late fee applies after Friday. You can pay in our app or at any branch.
+U: Okay, I will pay in the app tomorrow.
+
+== hospital | genuine | hinglish
+C: City hospital se bol rahi hoon, aapke blood test ki report aa gayi hai.
+U: Sab theek hai?
+C: Doctor kal subah das baje milna chahte hain. Kisi family member ko saath laiye.
+U: Kitna payment hoga?
+C: Counter par paanch sau rupaye consultation ke lagenge.
+
+== tax-ca | genuine | english
+C: Hi uncle, it is Neha, your accountant. The income tax department has sent a notice.
+U: Oh no, is it serious?
+C: No, they only want proof for one deduction. We have thirty days to reply.
+C: Bring the rent receipts to my office on Monday and I will file it.
+U: Thank you beta, I was worried.
+
+== tv-news | genuine | hindi
+C: आज की बड़ी खबर, पुलिस ने डिजिटल अरेस्ट गिरोह के छह लोगों को गिरफ्तार किया।
+C: आरोपी खुद को सीबीआई अधिकारी बताकर लोगों से पैसे ट्रांसफर करवाते थे।
+C: पुलिस ने कहा है कि ऐसी कॉल आए तो तुरंत फोन काटें और 1930 पर शिकायत करें।
+U: सुनो, टीवी की आवाज़ कम कर दो।
+
+== rm-deposit | genuine | hinglish
+C: Sir, main aapki branch se Anil bol raha hoon, aapki FD kal mature ho rahi hai.
+U: Haan Anil, interest rate kya chal raha hai?
+C: Saat percent. Renew karna ho to branch aa jaiye ya app se kar lijiye.
+U: Shukravaar ko aata hoon.
+C: Theek hai sir, passbook le aaiyega.
+
+== son-upi | genuine | hinglish
+C: Maa, mera purse kho gaya, do hazaar bhej do na UPI par.
+U: Arre kaise kho gaya?
+C: Metro mein. Papa ko mat batana, daantenge.
+U: Theek hai, bhej rahi hoon. Dhyan rakha kar.
+
+== tamil-delivery | genuine | tamil
+C: வணக்கம், உங்கள் பார்சல் வந்திருக்கிறது, வீட்டு வாசலில் நிற்கிறேன்.
+U: ஒரு நிமிடம், வருகிறேன்.
+C: டெலிவரி ஓடிபி சொல்லுங்கள்.
+U: மூன்று எட்டு ஒன்று ஐந்து.
+C: நன்றி அம்மா.
